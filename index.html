@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h3 class="my-4">Bookmarker</h3>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <hr>
+            <div class="bookmark-info text-center w-85 mx-auto p-5 my-3">
+                <h2 class="mb-4">Bookmark your favorite sites</h2>
+                <div class="form-group mb-3">
+                    <label for="Bookmark Name" class="mb-2">Site Name</label>
+                    <input type="text" class="form-control" id="BookmarkName" placeholder="Bookmark Name">
+                    <p class="alert alert-danger" id="alertName"> Name is required </p>
+                </div>
+                <div class="form-group mb-3">
+                    <label for="Bookmark URL" class="mb-2">Site URL</label>
+                    <input type="text" class="form-control" id="BookmarkURL" placeholder="website URL">
+                    <p class="alert alert-danger" id="alertURL"> Url Field is required</p>
+                </div>
+                <button onclick="submit()" class="btn btn-primary mt-3" id="submit">Submit</button>
+            </div>
+            <div id="bookmarkRes">
+                
+            </div>
+            <hr>
+        </div>
+    </section>
+    <footer>
+		<div class="container">
+			<p>© 2019 Bookmarker Inc.</p>
+		</div>
+	</footer>
+    <script src="js/index.js"></script>
+</body>
+</html>
